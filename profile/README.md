@@ -328,8 +328,7 @@ UDESC · UFC · UFRPE · University of Edinburgh · University of Plymouth · US
 ## 👥 Quem faz o LEMA
 
 Somos uma equipe multidisciplinar de **mais de 50 pessoas**, entre professores, pesquisadores, colaboradores
-e estudantes. Os professores e pesquisadores do laboratório são **José Angel Alvarez Perez**,
-**Roberto Wahrlich** e **Rodrigo Sant'Ana**. Conheça toda a equipe em
+e estudantes. Conheça toda a equipe em
 [lema.acad.univali.br › Equipe](https://lema.acad.univali.br/site/index.php?pagina=quem-somos).
 
 > [!TIP]

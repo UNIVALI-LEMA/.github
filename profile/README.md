@@ -1,11 +1,11 @@
 <p align="center">
   <a href="https://lema.acad.univali.br/">
-    <img src="assets/logos/univali-lema.png" width="600" alt="Logos da UNIVALI e do LEMA">
+    <img src="https://raw.githubusercontent.com/UNIVALI-LEMA/.github/main/assets/logos/univali-lema.png" width="600" alt="Logos da UNIVALI e do LEMA">
   </a>
 </p>
 
 <p align="center">
-  <img src="assets/banner-lema.svg" width="100%" alt="Ilustração animada do mar com navio de pesquisa, cardume e corais, com o título Laboratório de Estudos Marinhos Aplicados">
+  <img src="https://raw.githubusercontent.com/UNIVALI-LEMA/.github/main/assets/banner-lema.svg" width="100%" alt="Ilustração animada do mar com navio de pesquisa, cardume e corais, com o título Laboratório de Estudos Marinhos Aplicados">
 </p>
 
 <p align="center">
@@ -31,7 +31,7 @@
   <a href="#-fale-com-a-gente">Contato</a>
 </p>
 
-<img src="assets/ondas.svg" width="100%" alt="">
+<img src="https://raw.githubusercontent.com/UNIVALI-LEMA/.github/main/assets/ondas.svg" width="100%" alt="">
 
 ## 🌊 Boas-vindas a bordo!
 
@@ -88,7 +88,7 @@ Nossa pesquisa acompanha o oceano de ponta a ponta: da praia, de onde sai a cano
 até vales submarinos com milhares de metros de profundidade. **Siga os números na ilustração** 👇
 
 <p align="center">
-  <img src="assets/do-litoral-ao-mar-profundo.svg" width="100%" alt="Corte esquemático do oceano, da costa de Santa Catarina até a Zona de Fratura, com seis marcadores numerados explicados na tabela abaixo">
+  <img src="https://raw.githubusercontent.com/UNIVALI-LEMA/.github/main/assets/do-litoral-ao-mar-profundo.svg" width="100%" alt="Corte esquemático do oceano, da costa de Santa Catarina até a Zona de Fratura, com seis marcadores numerados explicados na tabela abaixo">
 </p>
 
 | | Onde | O que estudamos | Exemplos de projetos |
@@ -151,7 +151,7 @@ flowchart LR
 ## 📊 O LEMA em números
 
 <p align="center">
-  <img src="assets/lema-em-numeros.svg" width="100%" alt="O LEMA em números: 531 km de litoral e 35 municípios monitorados; até 2024, 10.290 pescadores cadastrados, 613.519 toneladas de pescado declaradas, 442.258 registros de produção e 203 categorias de pescado; mais de 40 estoques avaliados no MEEE-PDSES; 38 instituições no consórcio iAtlantic">
+  <img src="https://raw.githubusercontent.com/UNIVALI-LEMA/.github/main/assets/lema-em-numeros.svg" width="100%" alt="O LEMA em números: 531 km de litoral e 35 municípios monitorados; até 2024, 10.290 pescadores cadastrados, 613.519 toneladas de pescado declaradas, 442.258 registros de produção e 203 categorias de pescado; mais de 40 estoques avaliados no MEEE-PDSES; 38 instituições no consórcio iAtlantic">
 </p>
 
 <sub>Fontes: PMAP-SC (valores acumulados até 2024), MEEE-PDSES (estoques avaliados até 2019) e iAtlantic. Dados publicados em <a href="https://lema.acad.univali.br/">lema.acad.univali.br</a>.</sub>
@@ -347,18 +347,18 @@ e estudantes. Os professores e pesquisadores do laboratório são **José Angel 
 - 💼 **LinkedIn:** [Laboratório de Estudos Marinhos Aplicados](https://www.linkedin.com/company/laborat%C3%B3rio-de-estudos-marinhos-aplicados)
 - 🏛️ **UNIVALI:** [portal.univali.br](https://portal.univali.br)
 
-<img src="assets/ondas.svg" width="100%" alt="">
+<img src="https://raw.githubusercontent.com/UNIVALI-LEMA/.github/main/assets/ondas.svg" width="100%" alt="">
 
 <p align="center">
   <a href="https://portal.univali.br">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/logos/univali-branco.svg">
-      <img src="assets/logos/univali.svg" height="56" alt="UNIVALI">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/UNIVALI-LEMA/.github/main/assets/logos/univali-branco.svg">
+      <img src="https://raw.githubusercontent.com/UNIVALI-LEMA/.github/main/assets/logos/univali.svg" height="56" alt="UNIVALI">
     </picture>
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://lema.acad.univali.br/">
-    <img src="assets/logos/lema-icone.png" height="56" alt="LEMA">
+    <img src="https://raw.githubusercontent.com/UNIVALI-LEMA/.github/main/assets/logos/lema-icone.png" height="56" alt="LEMA">
   </a>
   <br>
   <sub><b>LEMA · Laboratório de Estudos Marinhos Aplicados</b><br>Universidade do Vale do Itajaí · Itajaí, Santa Catarina, Brasil</sub>

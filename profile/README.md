@@ -350,7 +350,10 @@ e estudantes. Os professores e pesquisadores do laboratório são **José Angel 
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://lema.acad.univali.br/">
-    <img src="https://raw.githubusercontent.com/UNIVALI-LEMA/.github/main/assets/logos/lema-icone.png" height="56" alt="LEMA">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/UNIVALI-LEMA/.github/main/assets/logos/lema-fundo-branco.png">
+      <img src="https://raw.githubusercontent.com/UNIVALI-LEMA/.github/main/assets/logos/lema.png" height="56" alt="LEMA">
+    </picture>
   </a>
   <br>
   <sub><b>LEMA · Laboratório de Estudos Marinhos Aplicados</b><br>Universidade do Vale do Itajaí · Itajaí, Santa Catarina, Brasil</sub>

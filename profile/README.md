@@ -342,6 +342,8 @@ e estudantes. Conheça toda a equipe em
 - 💼 **LinkedIn:** [Laboratório de Estudos Marinhos Aplicados](https://www.linkedin.com/company/laborat%C3%B3rio-de-estudos-marinhos-aplicados)
 - 🏛️ **UNIVALI:** [portal.univali.br](https://portal.univali.br)
 
+<img src="https://raw.githubusercontent.com/UNIVALI-LEMA/.github/main/assets/ondas.svg" width="100%" alt="">
+
 <p align="center">
   <a href="https://portal.univali.br">
     <picture>

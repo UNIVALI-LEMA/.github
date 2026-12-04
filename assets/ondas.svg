@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="60" viewBox="0 0 1200 60" preserveAspectRatio="none" role="img" aria-label="Ondas">
+<title>Ondas</title>
+<path d="M-240.0,22.0 Q-180.0,15.0 -120.0,22.0 T0.0,22.0 T120.0,22.0 T240.0,22.0 T360.0,22.0 T480.0,22.0 T600.0,22.0 T720.0,22.0 T840.0,22.0 T960.0,22.0 T1080.0,22.0 T1200.0,22.0 T1320.0,22.0 T1440.0,22.0 L1440.0,60.0 L-240.0,60.0 Z" fill="#6CCFF5" fill-opacity="0.55"><animateTransform attributeName="transform" type="translate" from="0 0" to="-240 0" dur="9s" repeatCount="indefinite"/></path>
+<path d="M-300.0,30.0 Q-225.0,24.0 -150.0,30.0 T0.0,30.0 T150.0,30.0 T300.0,30.0 T450.0,30.0 T600.0,30.0 T750.0,30.0 T900.0,30.0 T1050.0,30.0 T1200.0,30.0 T1350.0,30.0 T1500.0,30.0 L1500.0,60.0 L-300.0,60.0 Z" fill="#00ADEE" fill-opacity="0.55"><animateTransform attributeName="transform" type="translate" from="-300 0" to="0 0" dur="7s" repeatCount="indefinite"/></path>
+<path d="M-200.0,40.0 Q-150.0,35.0 -100.0,40.0 T0.0,40.0 T100.0,40.0 T200.0,40.0 T300.0,40.0 T400.0,40.0 T500.0,40.0 T600.0,40.0 T700.0,40.0 T800.0,40.0 T900.0,40.0 T1000.0,40.0 T1100.0,40.0 T1200.0,40.0 T1300.0,40.0 T1400.0,40.0 L1400.0,60.0 L-200.0,60.0 Z" fill="#0581BC" fill-opacity="0.85"><animateTransform attributeName="transform" type="translate" from="0 0" to="-200 0" dur="5s" repeatCount="indefinite"/></path>
+</svg>

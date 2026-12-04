@@ -301,6 +301,8 @@ está disponível para todo mundo, e a lista completa de cursos fica em
 
 👉 [Veja todas as publicações científicas](https://lema.acad.univali.br/site/index.php?pagina=artigos)
 
+<!-- Seção de parceiros oculta por enquanto: será reincluída com as logos dos parceiros.
+
 ## 🤝 Parceiros
 
 Ninguém estuda o oceano sozinho. Trabalhamos com universidades, agências de fomento, órgãos de governo,
@@ -321,6 +323,8 @@ UDESC · UFC · UFRPE · University of Edinburgh · University of Plymouth · US
 
 </details>
 
+-->
+
 ## 👥 Quem faz o LEMA
 
 Somos uma equipe multidisciplinar de **mais de 50 pessoas**, entre professores, pesquisadores, colaboradores
@@ -338,8 +342,6 @@ e estudantes. Os professores e pesquisadores do laboratório são **José Angel 
 - 📸 **Instagram:** [@lema_univali](https://www.instagram.com/lema_univali/)
 - 💼 **LinkedIn:** [Laboratório de Estudos Marinhos Aplicados](https://www.linkedin.com/company/laborat%C3%B3rio-de-estudos-marinhos-aplicados)
 - 🏛️ **UNIVALI:** [portal.univali.br](https://portal.univali.br)
-
-<img src="https://raw.githubusercontent.com/UNIVALI-LEMA/.github/main/assets/logos/univali-lema.png" width="100%" alt="">
 
 <p align="center">
   <a href="https://portal.univali.br">

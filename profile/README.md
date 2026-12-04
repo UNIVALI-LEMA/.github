@@ -148,14 +148,6 @@ flowchart LR
 
 </details>
 
-## 📊 O LEMA em números
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/UNIVALI-LEMA/.github/main/assets/lema-em-numeros.svg" width="100%" alt="O LEMA em números: 531 km de litoral e 35 municípios monitorados; até 2024, 10.290 pescadores cadastrados, 613.519 toneladas de pescado declaradas, 442.258 registros de produção e 203 categorias de pescado; mais de 40 estoques avaliados no MEEE-PDSES; 38 instituições no consórcio iAtlantic">
-</p>
-
-<sub>Fontes: PMAP-SC (valores acumulados até 2024), MEEE-PDSES (estoques avaliados até 2019) e iAtlantic. Dados publicados em <a href="https://lema.acad.univali.br/">lema.acad.univali.br</a>.</sub>
-
 ## 🚢 Projetos em destaque
 
 <table>
@@ -347,7 +339,7 @@ e estudantes. Os professores e pesquisadores do laboratório são **José Angel 
 - 💼 **LinkedIn:** [Laboratório de Estudos Marinhos Aplicados](https://www.linkedin.com/company/laborat%C3%B3rio-de-estudos-marinhos-aplicados)
 - 🏛️ **UNIVALI:** [portal.univali.br](https://portal.univali.br)
 
-<img src="https://raw.githubusercontent.com/UNIVALI-LEMA/.github/main/assets/ondas.svg" width="100%" alt="">
+<img src="https://raw.githubusercontent.com/UNIVALI-LEMA/.github/main/assets/logos/univali-lema.png" width="100%" alt="">
 
 <p align="center">
   <a href="https://portal.univali.br">
